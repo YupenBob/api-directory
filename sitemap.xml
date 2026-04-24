@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://api.xsanye.cn/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://api.xsanye.cn/#/category/weather</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://api.xsanye.cn/#/category/ip</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://api.xsanye.cn/#/category/exchange</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://api.xsanye.cn/#/category/domain</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://api.xsanye.cn/#/category/dns</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://api.xsanye.cn/#/category/url</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://api.xsanye.cn/#/category/random</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://api.xsanye.cn/#/category/dev</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+</urlset>
